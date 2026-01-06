@@ -7,10 +7,10 @@ Aplicación web para la gestión y simulación automática de cronogramas de sup
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-B73BFE?style=for-the-badge&logo=vite&logoColor=FFD62E)
 
-<!-- ## 🚀 Demo Desplegado -->
+## 🚀 Demo Desplegado
 
-<!-- Puedes probar la aplicación en vivo aquí:   -->
-<!-- 🔗 **[PON_AQUI_TU_LINK_DE_NETLIFY_O_VERCEL]** -->
+Puedes probar la aplicación en vivo aquí:  
+🔗 **[Ver Demo en Vivo](https://benill0.github.io/mining-schedule/)**
 
 ---
 
@@ -44,7 +44,7 @@ Para resolver las casuísticas de la prueba, se tomaron las siguientes decisione
 1.  **Clonar el repositorio**
 
     ```bash
-    git clone [https://github.com/TU_USUARIO/TU_REPO.git](https://github.com/TU_USUARIO/TU_REPO.git)
+    git clone [https://github.com/Benill0/mining-schedule.git](https://github.com/Benill0/mining-schedule.git)
     cd TU_REPO
     ```
 
@@ -63,8 +63,9 @@ Para resolver las casuísticas de la prueba, se tomaron las siguientes decisione
 
 ## 🧪 Tecnologías
 
-- **React 18**: Librería de UI.
+- **React 19**: Librería de UI.
 - **TypeScript**: Tipado estricto para lógica robusta.
 - **Tailwind CSS**: Estilizado moderno y responsivo.
 - **Vite**: Build tool de alto rendimiento.
 - **React Icons**: Iconografía.
+- **GitHub Pages**: Despliegue y hosting estático.
